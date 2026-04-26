@@ -18,7 +18,7 @@ claude
 
 ---
 
-## Skills (15 total)
+## Skills (16 total)
 
 ### 💻 Coding
 
@@ -28,6 +28,7 @@ claude
 | `/review` [source](https://github.com/anthropics/claude-code-skills) | Review a pull request with detailed analysis of code quality, security, and best practices. | `pr` `review` `git` `code-quality` |
 | `/security-review` [source](https://github.com/anthropics/claude-code-skills) | Complete a security review of pending changes on the current branch. Checks for OWASP top 10, injection vulnerabilities, and insecure patterns. | `security` `owasp` `audit` `vulnerability` |
 | `/api-store` [source](https://github.com/nuhgid/essential-claude-skills) | Guide for storing API keys securely in .env files with git protection. Integrates external services without exposing credentials. | `api` `security` `env` `credentials` |
+| `/ui-ux-pro-max` [source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI-powered design intelligence tool that generates professional UI/UX systems. Features 161 reasoning rules, 67 UI styles, 161 color palettes, 57 font pairings, and supports 15 frameworks including React, Next.js, Astro, Flutter, and SwiftUI. | `ui` `ux` `design-system` `components` `tailwind` |
 
 ### ✍️ Writing
 

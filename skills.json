@@ -133,5 +133,14 @@
     "category": "writing",
     "tags": ["publishing", "html", "substack", "repurpose"],
     "install": "github.com/nuhgid/essential-claude-skills"
+  },
+  {
+    "id": "ui-ux-pro-max",
+    "name": "ui-ux-pro-max",
+    "description": "AI-powered design intelligence tool that generates professional UI/UX systems. Features 161 reasoning rules, 67 UI styles, 161 color palettes, 57 font pairings, and supports 15 frameworks including React, Next.js, Astro, Flutter, and SwiftUI.",
+    "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "category": "coding",
+    "tags": ["ui", "ux", "design-system", "components", "tailwind"],
+    "install": "github.com/nextlevelbuilder/ui-ux-pro-max-skill"
   }
 ]
