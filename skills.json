@@ -135,6 +135,42 @@
     "install": "github.com/nuhgid/essential-claude-skills"
   },
   {
+    "id": "claude-seo",
+    "name": "seo",
+    "description": "Comprehensive SEO analysis skill with 20+ sub-skills covering technical SEO, on-page analysis, content quality (E-E-A-T), schema markup, Core Web Vitals, local SEO, and GEO for AI Overviews.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "audit", "technical", "e-e-a-t", "schema"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "claude-blog-agrici",
+    "name": "blog",
+    "description": "Blog writing and optimization skill aligned with SEO findings. Works alongside the claude-seo skill for end-to-end content and ranking workflows.",
+    "repo": "https://github.com/AgriciDaniel/claude-blog",
+    "category": "writing",
+    "tags": ["blogging", "seo", "content", "writing"],
+    "install": "github.com/AgriciDaniel/claude-blog"
+  },
+  {
+    "id": "banana-claude",
+    "name": "banana",
+    "description": "AI image generation for SEO assets and blog content via Gemini. Generates OG preview images, hero images, and inline illustrations.",
+    "repo": "https://github.com/AgriciDaniel/banana-claude",
+    "category": "coding",
+    "tags": ["images", "ai", "gemini", "og-image", "seo"],
+    "install": "github.com/AgriciDaniel/banana-claude"
+  },
+  {
+    "id": "ai-marketing-claude",
+    "name": "ai-marketing-claude",
+    "description": "Copywriting, emails, social content, ads, and conversion optimization. Community-contributed skill for full marketing workflow post-SEO audit.",
+    "repo": "https://github.com/zubair-trabzada/ai-marketing-claude",
+    "category": "writing",
+    "tags": ["marketing", "copywriting", "email", "social", "ads"],
+    "install": "github.com/zubair-trabzada/ai-marketing-claude"
+  },
+  {
     "id": "ui-ux-pro-max",
     "name": "ui-ux-pro-max",
     "description": "AI-powered design intelligence tool that generates professional UI/UX systems. Features 161 reasoning rules, 67 UI styles, 161 color palettes, 57 font pairings, and supports 15 frameworks including React, Next.js, Astro, Flutter, and SwiftUI.",
