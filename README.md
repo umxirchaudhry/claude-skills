@@ -18,7 +18,7 @@ claude
 
 ---
 
-## Skills (10 total)
+## Skills (15 total)
 
 ### 💻 Coding
 
@@ -27,12 +27,15 @@ claude
 | `/claude-api` [source](https://github.com/anthropics/claude-code-skills) | Build, debug, and optimize Claude API / Anthropic SDK apps with prompt caching. Handles model migrations and advanced features like tool use, batch, and citations. | `anthropic` `api` `sdk` `claude` |
 | `/review` [source](https://github.com/anthropics/claude-code-skills) | Review a pull request with detailed analysis of code quality, security, and best practices. | `pr` `review` `git` `code-quality` |
 | `/security-review` [source](https://github.com/anthropics/claude-code-skills) | Complete a security review of pending changes on the current branch. Checks for OWASP top 10, injection vulnerabilities, and insecure patterns. | `security` `owasp` `audit` `vulnerability` |
+| `/api-store` [source](https://github.com/nuhgid/essential-claude-skills) | Guide for storing API keys securely in .env files with git protection. Integrates external services without exposing credentials. | `api` `security` `env` `credentials` |
 
 ### ✍️ Writing
 
 | Skill | Description | Tags |
 |-------|-------------|------|
 | `/blog` [source](https://github.com/anthropics/claude-code-skills) | Full-lifecycle blog engine with 21 commands, 12 content templates, 5-category 100-point scoring, and 4 specialized agents. Optimized for Google rankings and AI citations. | `blogging` `seo` `content` `writing` |
+| `/article-to-blog` [source](https://github.com/nuhgid/essential-claude-skills) | Publish markdown articles with images to GitHub Pages using Quartz v4. Handles automated deployment of finished articles. | `publishing` `github-pages` `markdown` `quartz` |
+| `/article-to-html` [source](https://github.com/nuhgid/essential-claude-skills) | Convert published blog articles to HTML for Substack, Medium, or LinkedIn. Repurposes content across platforms with a single command. | `publishing` `html` `substack` `repurpose` |
 
 ### 🔍 Seo
 
@@ -49,6 +52,8 @@ claude
 | `/update-config` [source](https://github.com/anthropics/claude-code-skills) | Configure the Claude Code harness via settings.json. Manages hooks, permissions, env vars, and automated behaviors. | `config` `hooks` `settings` `permissions` |
 | `/loop` [source](https://github.com/anthropics/claude-code-skills) | Run a prompt or slash command on a recurring interval. Great for polling, repeated tasks, or scheduled operations within a session. | `automation` `loop` `recurring` `scheduling` |
 | `/schedule` [source](https://github.com/anthropics/claude-code-skills) | Create, update, list, or run scheduled remote agents on a cron schedule. Automates recurring tasks outside of active sessions. | `cron` `scheduling` `automation` `agents` |
+| `/google-workspace-credential` [source](https://github.com/nuhgid/essential-claude-skills) | Guide through creating OAuth credentials in Google Cloud Console. Helps obtain Client ID and Secret for Google API access. | `google` `oauth` `credentials` `setup` |
+| `/google-workspace-auth` [source](https://github.com/nuhgid/essential-claude-skills) | Authenticate Google Workspace accounts using OAuth and store credentials securely. Covers Gmail, Calendar, Drive, and Forms API access. | `google` `oauth` `authentication` `workspace` |
 
 ---
 

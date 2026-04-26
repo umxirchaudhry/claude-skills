@@ -88,5 +88,50 @@
     "category": "seo",
     "tags": ["seo", "audit", "crawl", "health-score"],
     "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "google-workspace-credential",
+    "name": "google-workspace-credential",
+    "description": "Guide through creating OAuth credentials in Google Cloud Console. Helps obtain Client ID and Secret for Google API access.",
+    "repo": "https://github.com/nuhgid/essential-claude-skills",
+    "category": "productivity",
+    "tags": ["google", "oauth", "credentials", "setup"],
+    "install": "github.com/nuhgid/essential-claude-skills"
+  },
+  {
+    "id": "google-workspace-auth",
+    "name": "google-workspace-auth",
+    "description": "Authenticate Google Workspace accounts using OAuth and store credentials securely. Covers Gmail, Calendar, Drive, and Forms API access.",
+    "repo": "https://github.com/nuhgid/essential-claude-skills",
+    "category": "productivity",
+    "tags": ["google", "oauth", "authentication", "workspace"],
+    "install": "github.com/nuhgid/essential-claude-skills"
+  },
+  {
+    "id": "api-store",
+    "name": "api-store",
+    "description": "Guide for storing API keys securely in .env files with git protection. Integrates external services without exposing credentials.",
+    "repo": "https://github.com/nuhgid/essential-claude-skills",
+    "category": "coding",
+    "tags": ["api", "security", "env", "credentials"],
+    "install": "github.com/nuhgid/essential-claude-skills"
+  },
+  {
+    "id": "article-to-blog",
+    "name": "article-to-blog",
+    "description": "Publish markdown articles with images to GitHub Pages using Quartz v4. Handles automated deployment of finished articles.",
+    "repo": "https://github.com/nuhgid/essential-claude-skills",
+    "category": "writing",
+    "tags": ["publishing", "github-pages", "markdown", "quartz"],
+    "install": "github.com/nuhgid/essential-claude-skills"
+  },
+  {
+    "id": "article-to-html",
+    "name": "article-to-html",
+    "description": "Convert published blog articles to HTML for Substack, Medium, or LinkedIn. Repurposes content across platforms with a single command.",
+    "repo": "https://github.com/nuhgid/essential-claude-skills",
+    "category": "writing",
+    "tags": ["publishing", "html", "substack", "repurpose"],
+    "install": "github.com/nuhgid/essential-claude-skills"
   }
 ]
