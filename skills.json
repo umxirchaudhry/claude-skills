@@ -1,0 +1,92 @@
+[
+  {
+    "id": "blog",
+    "name": "blog",
+    "description": "Full-lifecycle blog engine with 21 commands, 12 content templates, 5-category 100-point scoring, and 4 specialized agents. Optimized for Google rankings and AI citations.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "writing",
+    "tags": ["blogging", "seo", "content", "writing"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "seo",
+    "name": "seo",
+    "description": "Comprehensive SEO analysis for any website. Full site audits, technical SEO, schema markup, Core Web Vitals, E-E-A-T, and GEO for AI Overviews.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "seo",
+    "tags": ["seo", "audit", "technical", "schema"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "claude-api",
+    "name": "claude-api",
+    "description": "Build, debug, and optimize Claude API / Anthropic SDK apps with prompt caching. Handles model migrations and advanced features like tool use, batch, and citations.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "coding",
+    "tags": ["anthropic", "api", "sdk", "claude"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "review",
+    "name": "review",
+    "description": "Review a pull request with detailed analysis of code quality, security, and best practices.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "coding",
+    "tags": ["pr", "review", "git", "code-quality"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "security-review",
+    "name": "security-review",
+    "description": "Complete a security review of pending changes on the current branch. Checks for OWASP top 10, injection vulnerabilities, and insecure patterns.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "coding",
+    "tags": ["security", "owasp", "audit", "vulnerability"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "init",
+    "name": "init",
+    "description": "Initialize a new CLAUDE.md file with codebase documentation, architecture notes, and project conventions.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "productivity",
+    "tags": ["setup", "documentation", "claude.md"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "update-config",
+    "name": "update-config",
+    "description": "Configure the Claude Code harness via settings.json. Manages hooks, permissions, env vars, and automated behaviors.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "productivity",
+    "tags": ["config", "hooks", "settings", "permissions"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "loop",
+    "name": "loop",
+    "description": "Run a prompt or slash command on a recurring interval. Great for polling, repeated tasks, or scheduled operations within a session.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "productivity",
+    "tags": ["automation", "loop", "recurring", "scheduling"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "schedule",
+    "name": "schedule",
+    "description": "Create, update, list, or run scheduled remote agents on a cron schedule. Automates recurring tasks outside of active sessions.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "productivity",
+    "tags": ["cron", "scheduling", "automation", "agents"],
+    "install": "Built-in Claude Code skill"
+  },
+  {
+    "id": "seo-audit",
+    "name": "seo-audit",
+    "description": "Full website SEO audit with parallel subagent delegation. Crawls up to 500 pages, detects business type, and generates health score.",
+    "repo": "https://github.com/anthropics/claude-code-skills",
+    "category": "seo",
+    "tags": ["seo", "audit", "crawl", "health-score"],
+    "install": "Built-in Claude Code skill"
+  }
+]

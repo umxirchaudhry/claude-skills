@@ -1,0 +1,63 @@
+# Claude Skills — Vibe Coding Resource List
+
+> A curated list of publicly available Claude Code skills for better vibe coding.
+> Maintained at [umxir.com/claude-skills](https://umxir.com/claude-skills) — auto-synced on every update.
+
+## What are Claude Skills?
+
+Claude Code skills are slash commands that extend Claude Code's capabilities. Each skill is a specialised agent or workflow you can invoke with `/skill-name` inside a Claude Code session.
+
+```bash
+# Install Claude Code
+npm install -g @anthropic-ai/claude-code
+
+# Run any skill
+claude
+> /blog write "my post topic"
+```
+
+---
+
+## Skills (10 total)
+
+### 💻 Coding
+
+| Skill | Description | Tags |
+|-------|-------------|------|
+| `/claude-api` [source](https://github.com/anthropics/claude-code-skills) | Build, debug, and optimize Claude API / Anthropic SDK apps with prompt caching. Handles model migrations and advanced features like tool use, batch, and citations. | `anthropic` `api` `sdk` `claude` |
+| `/review` [source](https://github.com/anthropics/claude-code-skills) | Review a pull request with detailed analysis of code quality, security, and best practices. | `pr` `review` `git` `code-quality` |
+| `/security-review` [source](https://github.com/anthropics/claude-code-skills) | Complete a security review of pending changes on the current branch. Checks for OWASP top 10, injection vulnerabilities, and insecure patterns. | `security` `owasp` `audit` `vulnerability` |
+
+### ✍️ Writing
+
+| Skill | Description | Tags |
+|-------|-------------|------|
+| `/blog` [source](https://github.com/anthropics/claude-code-skills) | Full-lifecycle blog engine with 21 commands, 12 content templates, 5-category 100-point scoring, and 4 specialized agents. Optimized for Google rankings and AI citations. | `blogging` `seo` `content` `writing` |
+
+### 🔍 Seo
+
+| Skill | Description | Tags |
+|-------|-------------|------|
+| `/seo` [source](https://github.com/anthropics/claude-code-skills) | Comprehensive SEO analysis for any website. Full site audits, technical SEO, schema markup, Core Web Vitals, E-E-A-T, and GEO for AI Overviews. | `seo` `audit` `technical` `schema` |
+| `/seo-audit` [source](https://github.com/anthropics/claude-code-skills) | Full website SEO audit with parallel subagent delegation. Crawls up to 500 pages, detects business type, and generates health score. | `seo` `audit` `crawl` `health-score` |
+
+### ⚡ Productivity
+
+| Skill | Description | Tags |
+|-------|-------------|------|
+| `/init` [source](https://github.com/anthropics/claude-code-skills) | Initialize a new CLAUDE.md file with codebase documentation, architecture notes, and project conventions. | `setup` `documentation` `claude.md` |
+| `/update-config` [source](https://github.com/anthropics/claude-code-skills) | Configure the Claude Code harness via settings.json. Manages hooks, permissions, env vars, and automated behaviors. | `config` `hooks` `settings` `permissions` |
+| `/loop` [source](https://github.com/anthropics/claude-code-skills) | Run a prompt or slash command on a recurring interval. Great for polling, repeated tasks, or scheduled operations within a session. | `automation` `loop` `recurring` `scheduling` |
+| `/schedule` [source](https://github.com/anthropics/claude-code-skills) | Create, update, list, or run scheduled remote agents on a cron schedule. Automates recurring tasks outside of active sessions. | `cron` `scheduling` `automation` `agents` |
+
+---
+
+## How to Contribute
+
+1. Open an issue describing the skill you want added.
+2. Or open a PR against the [website repo](https://github.com/umxirchaudhry/umxir.com) editing `src/data/skills.json`.
+3. The README here is auto-generated — do not edit it directly.
+
+---
+
+*Auto-generated from [umxir.com/claude-skills](https://umxir.com/claude-skills). Last updated: 2026-04-26*
