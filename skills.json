@@ -135,12 +135,210 @@
     "install": "github.com/nuhgid/essential-claude-skills"
   },
   {
-    "id": "claude-seo",
+    "id": "agrici-seo",
     "name": "seo",
-    "description": "Comprehensive SEO analysis skill with 20+ sub-skills covering technical SEO, on-page analysis, content quality (E-E-A-T), schema markup, Core Web Vitals, local SEO, and GEO for AI Overviews.",
+    "description": "Main SEO orchestrator skill with routing table and core rules. Entry point for all 22 sub-skills in the claude-seo ecosystem.",
     "repo": "https://github.com/AgriciDaniel/claude-seo",
     "category": "seo",
-    "tags": ["seo", "audit", "technical", "e-e-a-t", "schema"],
+    "tags": ["seo", "orchestrator", "audit", "routing"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-audit",
+    "name": "seo-audit",
+    "description": "Full site SEO audit with up to 15 parallel subagents. Crawls the entire site, detects business type, and generates a prioritised health score.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "audit", "crawl", "parallel-agents"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-page",
+    "name": "seo-page",
+    "description": "Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and performance.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "on-page", "analysis", "single-page"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-technical",
+    "name": "seo-technical",
+    "description": "Technical SEO audit across 9 categories: crawlability, indexability, security, URL structure, mobile, Core Web Vitals, structured data, JS rendering, and IndexNow.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "technical", "cwv", "crawlability", "indexability"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-content",
+    "name": "seo-content",
+    "description": "E-E-A-T and content quality analysis. Evaluates readability, depth, AI citation readiness, and thin content detection.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "e-e-a-t", "content-quality", "readability"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-schema",
+    "name": "seo-schema",
+    "description": "Schema.org detection, validation, and generation. Produces JSON-LD structured data for rich results in Google Search.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "schema", "json-ld", "structured-data", "rich-results"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-sitemap",
+    "name": "seo-sitemap",
+    "description": "XML sitemap analysis or generation with industry templates. Validates format, URLs, and structure for Cloudflare Pages and static hosts.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "sitemap", "xml", "indexing"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-images",
+    "name": "seo-images",
+    "description": "Image SEO covering on-page audit, SERP image analysis, alt text, file size, format conversion (WebP/AVIF), and IPTC/XMP metadata injection.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "images", "alt-text", "webp", "image-optimization"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-geo",
+    "name": "seo-geo",
+    "description": "Generative Engine Optimization for AI search. Optimizes content for Google AI Overviews, ChatGPT, and Perplexity with passage-level citability scoring.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "geo", "ai-overviews", "perplexity", "chatgpt"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-local",
+    "name": "seo-local",
+    "description": "Local SEO analysis covering Google Business Profile, NAP consistency, citations, reviews, local schema, and multi-location SEO.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "local", "gbp", "citations", "map-pack"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-maps",
+    "name": "seo-maps",
+    "description": "Maps intelligence including geo-grid rank tracking, GBP profile auditing, review intelligence, cross-platform NAP verification, and competitor radius mapping.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "maps", "geo-grid", "gbp", "local-rank"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-plan",
+    "name": "seo-plan",
+    "description": "Strategic SEO planning by industry. Generates topic clusters, content calendars, and implementation roadmaps tailored to business type.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "strategy", "planning", "content-calendar"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-programmatic",
+    "name": "seo-programmatic",
+    "description": "Programmatic SEO analysis and planning for pages generated at scale. Covers template engines, URL patterns, thin content safeguards, and index bloat prevention.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "programmatic", "scale", "template-pages"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-competitor-pages",
+    "name": "seo-competitor-pages",
+    "description": "Generates SEO-optimized competitor comparison and alternatives pages including X vs Y layouts, feature matrices, schema markup, and conversion optimization.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "competitor", "comparison-pages", "vs-pages"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-hreflang",
+    "name": "seo-hreflang",
+    "description": "International SEO and hreflang audit, validation, and generation. Detects common mistakes and validates language/region codes.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "hreflang", "international", "i18n", "multilingual"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-google",
+    "name": "seo-google",
+    "description": "Google SEO APIs integration: Search Console, PageSpeed Insights, CrUX field data with 25-week history, Indexing API, and GA4 organic traffic.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "google", "search-console", "pagespeed", "ga4"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-backlinks",
+    "name": "seo-backlinks",
+    "description": "Backlink profile analysis using free and paid sources. Covers referring domains, anchor text distribution, toxic link detection, and competitor gap analysis.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "backlinks", "link-building", "anchor-text", "toxic-links"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-cluster",
+    "name": "seo-cluster",
+    "description": "SERP-based semantic clustering and content architecture. Groups keywords by intent and builds hub-and-spoke topic cluster structures.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "clustering", "topic-cluster", "keyword-intent"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-sxo",
+    "name": "seo-sxo",
+    "description": "Search Experience Optimization with page-type analysis. Bridges SEO and UX by evaluating intent match, content layout, and conversion signals.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "sxo", "ux", "conversion", "search-experience"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-drift",
+    "name": "seo-drift",
+    "description": "SEO drift monitoring and baseline comparison. Detects ranking drops, traffic shifts, and content decay over time.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "monitoring", "drift", "ranking", "content-decay"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-ecommerce",
+    "name": "seo-ecommerce",
+    "description": "E-commerce SEO with product schema, category page optimization, and marketplace data integration for Shopify, WooCommerce, and similar platforms.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "ecommerce", "product-schema", "shopify", "woocommerce"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-dataforseo",
+    "name": "seo-dataforseo",
+    "description": "Live SEO data via DataForSEO MCP. Covers SERP analysis, keyword research, backlink profiles, on-page analysis, and AI visibility checks.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "dataforseo", "serp", "keyword-research", "live-data"],
+    "install": "github.com/AgriciDaniel/claude-seo"
+  },
+  {
+    "id": "agrici-seo-image-gen",
+    "name": "seo-image-gen",
+    "description": "AI image generation for SEO assets via Gemini. Audits OG/social preview images and generates blog hero images, schema images, and product photography.",
+    "repo": "https://github.com/AgriciDaniel/claude-seo",
+    "category": "seo",
+    "tags": ["seo", "image-gen", "og-image", "gemini", "social-preview"],
     "install": "github.com/AgriciDaniel/claude-seo"
   },
   {
